@@ -1,0 +1,12 @@
+.Fdi {
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 100%;
+    margin-bottom: 5%;
+    overflow: scroll;
+}
+
+.fP{
+    overflow: scroll;
+}

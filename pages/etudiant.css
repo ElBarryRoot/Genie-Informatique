@@ -1,0 +1,174 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color:azure;
+    
+}
+
+h1{
+    text-align: center;
+    color:white;
+    margin-bottom: 5%;
+}
+ul{
+    display: flex;
+    justify-content:space-around;
+   
+
+}
+.lien{
+    box-shadow: 5px 5px 5px 0.5px;
+    border-radius: 10px;
+    height: 30%;
+    width: 50%;
+    align-items: center;
+    margin-top: 10%;
+    margin-left: 20%;
+    margin-right: 30%;
+    background-color: rgb(0, 115, 255);
+ 
+}
+li{
+    list-style: none;
+
+}
+.modal{
+    visibility: hidden;
+    position: absolute;
+    opacity: 0;
+    display: flex;
+    background-color: rgba(77, 77, 77, .7);
+    
+}
+
+a{
+    text-decoration: none;
+   padding: 15px;
+   background-color: white;
+   border-radius: 10px;
+   color: black;
+   text-transform: uppercase;
+
+
+
+}
+.container{
+    display: flex;
+    /* align-items: center; */
+    /* justify-content: space-around; */
+}
+
+.ajout{
+    width: 370px;
+    height: 510px;
+    position: relative;
+    background-color: #FFF;
+    border-radius: 7px;
+    margin-top: 30px;
+    margin-left: 10px;
+}
+
+
+.ajout h2{
+    text-align: center;
+}
+
+.container .ajout form .info{
+    margin: 35px;
+}
+
+.info input, .info select{
+    position: absolute;
+    right: 0;
+    padding: 7px;
+    margin-right: 30px;
+    border-radius: 5px;
+
+}
+
+.info label{
+    font-size: 20px;
+}
+
+.info select{
+    width: 50%;
+}
+
+/* container 2 */
+
+.container-2{
+    background-color: #FFF;
+    margin-left: 10px;
+    margin-top: 30px;
+    width: 71%;
+    border-radius: 7px;
+}
+
+.container-2 h2{
+    text-align: center;
+}
+
+.container-2 table thead tr th{
+    padding: 24px;
+}
+
+tbody a{
+    margin-left: 25px;
+}
+
+/* enregistrement et annulation */
+
+.action_en{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.action_en input{
+    background-color: rgb(0, 115, 255);
+    padding: 5px 40px;
+    border: none;
+    color: #FFF;
+    border-radius: 5px;
+    margin-top: 30px;
+}
+
+.action_en .right {
+    position: absolute;
+    right: 0;
+    margin-right: 30px;
+}
+
+.action_en .left {
+    position: absolute;
+    left: 0;
+    margin-left: 27px;
+}
+
+
+
+@media (max-width: 1130px){
+    .container{
+        display: block;
+    }
+
+    /* .ajout{
+        width: 40%;
+        margin: auto;
+    } */
+
+    .container-2{
+        width: 90%;
+        height: 400px;
+    }
+
+    .container-2 table thead tr th{
+        padding: 15px;
+    }
+}
